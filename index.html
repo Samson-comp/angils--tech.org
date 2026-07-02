@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AngilsTech — Registration</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;500;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="small-pill">• NEW ACCOUNT REGISTRATION</div>
+        <h1 class="title">AngilsTech Club<br><span>Registration</span></h1>
+        <p class="subtitle">Welcome to AngilsTech community. Create your
+             account to enjoy amazing services we offer. Join <strong>500+
+             </strong> students who are gaining a lot of experience from us.</p>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">TRAINING STUDENTS</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">99.9%</div>
+            <div class="stat-label">UPTIME</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">Free</div>
+            <div class="stat-label">To Join</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">24/7</div>
+            <div class="stat-label">SUPPORT</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="card-wrapper">
+      <div class="card">
+        <div class="card-header">
+          <div class="header-left">
+            <div class="account-setup">ACCOUNT SETUP</div>
+            <nav class="tabs">
+              <button class="tab active">PERSONAL INFO</button>
+              <button class="tab">CONTACT, INSTITUTION & SKILL(S)</button>
+              <button class="tab">SECURITY</button>
+            </nav>
+          </div>
+          <div class="header-right">0% Complete</div>
+        </div>
+
+        <div class="card-body">
+          <div class="step">— STEP 1 OF 3</div>
+          <h2 class="section-title">Personal Information</h2>
+          <p class="section-desc">Tell us who you are. All fields marked <span class="required">*</span> are required.</p>
+
+          <form id="regForm" class="form-grid" autocomplete="off" novalidate>
+            <div class="step-content" data-step="1">
+            <div class="form-row">
+              <label>
+                <span class="label-text">First name <span class="required">*</span></span>
+                <div class="input-with-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4 0-7 2-7 4v2h14v-2c0-2-3-4-7-4z"/></svg>
+                  <input type="text" name="first" placeholder="Peterson" required>
+                </div>
+              </label>
+
+              <label>
+                <span class="label-text">Last name <span class="required">*</span></span>
+                <div class="input-with-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4 0-7 2-7 4v2h14v-2c0-2-3-4-7-4z"/></svg>
+                  <input type="text" name="last" placeholder="Obel" required>
+                </div>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                <span class="label-text">Phone number <span class="required">*</span></span>
+                <div class="input-with-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.05 15.05 0 0 0 6.6 6.6l1.8-1.8a1 1 0 0 1 1-.2c1.2.5 2.8.9 4.6.9a1 1 0 0 1 1 1V21a1 1 0 0 1-1 1C8.3 22 2 15.7 2 7a1 1 0 0 1 1-1h2.6a1 1 0 0 1 1 1c0 1.8.3 3.4.9 4.6a1 1 0 0 1-.2 1l-1.7 1.2z"/></svg>
+                  <input type="tel" name="phone" placeholder="+254790524398" required>
+                </div>
+              </label>
+
+              <label>
+                <span class="label-text">Age <span class="required">*</span></span>
+                <div class="input-with-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 .001 20.001A10 10 0 0 0 12 2zm1 11h3v2h-5V7h2v6z"/></svg>
+                  <input type="number" name="age" placeholder="23" min="1" required>
+                </div>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" id="backBtn" class="btn btn-ghost" disabled>← BACK</button>
+              <div class="action-right">
+                <button type="reset" class="btn btn-reset">⟳ RESET</button>
+                <button type="button" id="nextBtn" class="btn btn-primary">NEXT →</button>
+              </div>
+
+            </div>
+            </div>
+              <!-- this for step two -->
+            <div class="step-content" data-step="2" hidden>
+              <div class="form-row">
+                <label>
+                  <span class="label-text">Email <span class="required">*</span></span>
+                  <div class="input-with-icon">
+                    <input type="email" name="email" placeholder="you@example.com" required>
+                  </div>
+                </label>
+
+                <label>
+                  <span class="label-text">Institution</span>
+                  <div class="input-with-icon">
+                    <input type="text" name="institution" placeholder="Your school or company">
+                  </div>
+                </label>
+              </div>
+
+              <div class="form-row">
+                <label style="width:100%;">
+                  <span class="label-text">Skills/Interests</span>
+                  <textarea name="skills" placeholder="e.g. Web dev, AI" rows="3"></textarea>
+                </label>
+              </div>
+
+              <div class="form-actions">
+                <button type="button" id="backBtn2" class="btn btn-ghost">← BACK</button>
+                <div class="action-right">
+                  <button type="reset" class="btn btn-reset">⟳ RESET</button>
+                  <button type="button" id="nextBtn2" class="btn btn-primary">NEXT →</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="step-content" data-step="3" hidden>
+              <div class="form-row">
+                <label>
+                  <span class="label-text">Password <span class="required">*</span></span>
+                  <div class="input-with-icon">
+                    <input type="password" name="password" placeholder="Create password" required>
+                  </div>
+                </label>
+
+                <label>
+                  <span class="label-text">Confirm password <span class="required">*</span></span>
+                  <div class="input-with-icon">
+                    <input type="password" name="password2" placeholder="Confirm password" required>
+                  </div>
+                </label>
+              </div>
+
+              <div class="form-actions">
+                <button type="button" id="backBtn3" class="btn btn-ghost">← BACK</button>
+                <div class="action-right">
+                  <button type="reset" class="btn btn-reset">⟳ RESET</button>
+                  <button type="submit" id="submitBtn" class="btn btn-primary">SUBMIT</button>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-note">Built for learning — customize fonts, colors and fields as needed.</footer>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>

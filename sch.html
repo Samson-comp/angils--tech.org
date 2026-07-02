@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AngilsTech - club Registration</title>
+    <link rel="stylesheet" href="sch.css">
+</head>
+<body>
+    <main class="page">
+        <header class="hero">
+            <div class="hero-inner">
+                <div class="small-pill">. SCHOOL COMPETITION REGISTRATION</div>
+                <h1 class="title">AngilsTech <span>School</span><br> Competition Portal</h1>
+                <h2 class="sub-title">Register your institution to compete in Kenya's premier student tech <br> competitions. Join <strong>120+</strong> schools already battling for the AngilsTech <br>
+                Championship.</h2>
+            </div>
+
+            <div class="stats">
+            <div class="stat">
+                <div class="stat-number">120+</div>
+                <div class="stat-label"> SCHOOLS ENROLLED</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">6</div>
+                <div class="stat-label">COMPETITION TRACKS</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">FREE</div>
+                <div class="stat-label">TO REGISTER</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">KES 500K</div>
+                <div class="stat-label">PRIZE POOL</div>
+            </div>
+        </div>                                                                                                                                                                                              
+        </header>
+
+        <section class="card-wrapper">
+            <div class="card">
+                <div class="card-header">
+                    <div class="card-left">
+                        <div class="account-setup">ACCOUNT SETUP</div>
+                        <nav class="tabs" aria-label="Registration steps">
+                            <button type="button" class="tab active">SCHOOL IDENTITY</button>
+                            <button type="button" class="tab">CONTACTS & CATEGORY</button>
+                            <button type="button" class="tab">TERMS & CONFIRM</button>
+                        </nav>
+                    </div>
+                    <div class="header-right">0% <span>Complete</span></div>
+                    </div>
+                    
+                     <div class="card-body">
+                     <div class="step-content" data-step="1">
+                      <div class="step">STEP 1 OF 3</div>
+                      <h2 class="section-title">SCHOOL IDENTITY</h2>
+                      <p class="section-desc">Tell us about your institution. All fields marked <span class="required">*</span> are required.</p>
+
+                     
+          <form id="regForm" class="form-grid" autocomplete="off" novalidate>
+            <div class="form-row">
+              <label>
+                <span class="label-text">SCHOOL NAME <span class="required">*</span></span>
+                <div class="input-with-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor"
+                     d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4 0-7 2-7 4v2h14v-2c0-2-3-4-7-4z"/></svg>
+                  <input type="text" name="schol" placeholder="e.g Nairobi High School" required>
+                </div>
+              </label>
+
+              <label>
+                <span class="label-text">SCHOOL TYPE <span class="required">*</span></span>
+                <div class="input-with-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor"
+                     d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4 0-7 2-7 4v2h14v-2c0-2-3-4-7-4z"/></svg>
+                  <select name="schoolType" required>
+                    <option value="">-- Select Type --</option>
+                    <option value="government">Public School</option>
+                    <option value="non-government">Private School</option>
+                  </select>
+                </div>
+             </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                <span class="label-text">SCHOOL REGISTRATION NO. <span class="required">*</span></span>
+                <div class="input-with-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.05 15.05 0 0 0 6.6 6.6l1.8-1.8a1 1 0 0 1 1-.2c1.2.5 2.8.9 4.6.9a1 1 0 0 1 1 1V21a1 1 0 0 1-1 1C8.3 22 2 15.7 2 7a1 1 0 0 1 1-1h2.6a1 1 0 0 1 1 1c0 1.8.3 3.4.9 4.6a1 1 0 0 1-.2 1l-1.7 1.2z"/></svg>
+                  <input type="tel" name="phone" placeholder="e.g SEC/2019/04650" required>
+                </div>
+              </label>
+
+              <label>
+                <span class="label-text">YEAR ESTABLISHED.<span class="required">*</span></span>
+                <div class="input-with-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 .001 20.001A10 10 0 0 0 12 2zm1 11h3v2h-5V7h2v6z"/></svg>
+                  <input type="number" name="age" placeholder="e.g 1989" required>
+                </div>
+              </label>
+
+               <label>
+                <span class="label-text">COUNTY.<span class="required">*</span></span>
+                <div class="input-with-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 .001 20.001A10 10 0 0 0 12 2zm1 11h3v2h-5V7h2v6z"/></svg>
+                  <input type="text" name="county" placeholder="Siaya" required>
+                </div>
+              </label>
+
+               <label>
+                <span class="label-text">TOWN / SUB-COUNTY<span class="required">*</span></span>
+                <div class="input-with-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 .001 20.001A10 10 0 0 0 12 2zm1 11h3v2h-5V7h2v6z"/></svg>
+                  <input type="text" name="town" placeholder="Rarieda" required>
+                </div>
+              </label>
+
+               <label>
+                <span class="label-text">POSTAL ADDRESS.<span class="required">*</span></span>
+                <div class="input-with-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 .001 20.001A10 10 0 0 0 12 2zm1 11h3v2h-5V7h2v6z"/></svg>
+                  <input type="text" name="postal" placeholder="e.g  P.O. Box 23 - 0100, Nairobi" required>
+                </div>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" id="backBtn" class="btn btn-ghost" disabled>← BACK</button>
+              <div class="action-right">
+                <button type="reset" class="btn btn-reset">⟳ RESET</button>
+                <button type="button" id="nextBtn" class="btn btn-primary">NEXT →</button>
+              </div>
+            </div>  
+            </div>
+            <!--step two-->
+            <div class="step-content" data-step="2" hidden>
+              <div class="step">STEP 2 OF 3</div>
+
+              <div class="form-row">
+                <label>
+                  <span class="label-text">SCHOOL EMAIL. <span class="required">*</span></span>
+                  <div class="input-with-icon">
+                    <input type="email" name="email" placeholder="example@gmail.com" required>
+                  </div>
+                </label>
+
+                <label>
+                  <span class="label-text">CONTACT NUMBER. <span class="required">*</span></span>
+                  <div class="input-with-icon">
+                    <input type="tel" name="tel" placeholder="+254789000000" required>
+                  </div>
+                </label>
+              </div>
+                <div class="form-row">
+                <label style="width:100%;">
+                  <span class="label-text">Skills/Interests</span>
+                  <textarea name="skills" placeholder="e.g. Web dev, AI" rows="3"></textarea>
+                </label>
+              </div>
+
+              <div class="form-actions">
+                <button type="button" id="backBtn2" class="btn btn-ghost">← BACK</button>
+                <div class="action-right">
+                  <button type="reset" class="btn btn-reset">⟳ RESET</button>
+                  <button type="button" id="nextBtn2" class="btn btn-primary">NEXT →</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="step-content" data-step="3" hidden>
+              <div class="step">STEP 3 OF 3</div>
+
+              <div class="form-row">
+                <label>
+                  <span class="label-text">Password <span class="required">*</span></span>
+                  <div class="input-with-icon">
+                    <input type="password" name="password" placeholder="Create password" required>
+                  </div>
+                </label>
+
+                <label>
+                  <span class="label-text">Confirm password <span class="required">*</span></span>
+                  <div class="input-with-icon">
+                    <input type="password" name="password2" placeholder="Confirm password" required>
+                  </div>
+                </label>
+              </div>
+
+              <label>
+                <div class="input-with-icon">
+                <input type="checkbox" name="checkbox" required>
+                </div>
+                <p>By checking the box you confirm that you have read and agreed to <a href="#">terms and conditions</a>.</p>
+              </label>
+              <div class="form-actions">
+                <button type="button" id="backBtn3" class="btn btn-ghost">← BACK</button>
+                <div class="action-right">
+                  <button type="reset" class="btn btn-reset">⟳ RESET</button>
+                  <button type="submit" id="submitBtn" class="btn btn-primary">SUBMIT</button>
+                </div>
+
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <script src="sch.js"></script>
+    <footer class="footer-note">AngilsTech organisation is here for you. Always feel at home.</footer>
+  </main>
+</body>
+</html>
